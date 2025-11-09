@@ -1,0 +1,8 @@
+id,name,category,price,material
+101,Wooden Bowl,home_decor,45.00,Teak
+102,Silver Earrings,jewelry,,Sterling Silver
+103,Silk Scarf,apparel,29.99,Silk
+104,Brass Statue,home_decor,abc,Brass
+105,Leather Wallet,fashion,75.50,Leather
+106,,fashion,120.00,Cotton
+107,Copper Bottle,home_decor,-5.00,Copper
